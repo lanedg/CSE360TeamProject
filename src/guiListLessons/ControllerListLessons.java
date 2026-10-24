@@ -11,11 +11,10 @@ public class ControllerListLessons {
 
     protected static void performEdit(String selectedLesson) {
     	if (selectedLesson != null) {
-            // Extracts the ID from your list string (Format: "ID: 12 - Title: ...")
             String idString = selectedLesson.split(" ")[1]; 
             int lessonId = Integer.parseInt(idString);
-            guiLessonEdit.ViewLesson.editLessonGUI(ViewListLessons.theStage, ViewListLessons.theUser, lessonId);
             
+            guiLessonEdit.ViewLesson.editLessonGUI(ViewListLessons.theStage, ViewListLessons.theUser, lessonId);
             ViewListLessons.fullList = database.LessonsLearnedHelper.getLessonsForAuthor(ViewListLessons.theUser.getUserName());
             ViewListLessons.updateListView(ViewListLessons.fullList);
             
