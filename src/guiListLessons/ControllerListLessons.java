@@ -10,11 +10,14 @@ public class ControllerListLessons {
     }
 
     protected static void performEdit(String selectedLesson) {
-        if (selectedLesson != null) {
+    	if (selectedLesson != null) {
+            // Extracts the ID from your list string (Format: "ID: 12 - Title: ...")
             String idString = selectedLesson.split(" ")[1]; 
             int lessonId = Integer.parseInt(idString);
+            guiLessonEdit.ViewLesson.editLessonGUI(ViewListLessons.theStage, ViewListLessons.theUser, lessonId);
             
-            System.out.println("Ready to call Farid's edit method for Lesson ID: " + lessonId);
+            ViewListLessons.fullList = database.LessonsLearnedHelper.getLessonsForAuthor(ViewListLessons.theUser.getUserName());
+            ViewListLessons.updateListView(ViewListLessons.fullList);
             
         } else {
             System.out.println("Please select a lesson to edit.");
