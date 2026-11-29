@@ -74,7 +74,7 @@ public class ControllerCuratorHome {
 	 *
 	 */
 	protected static void performMergeData() {
-		showNotYetAvailable("Merge Time and Effort Data");
+		guiCuratorMerge.ViewCuratorMerge.display();
 	}
 
 
