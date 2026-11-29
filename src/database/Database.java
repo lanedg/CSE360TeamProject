@@ -105,6 +105,7 @@ public class Database {
 			connection = DriverManager.getConnection(DB_URL, USER, PASS);
 			statement = connection.createStatement();
 			LessonsLearnedHelper.initializeTable(); // initialize lessons learned table
+			LessonsLearnedHelper.initializeSearchTermsTable(); // initialize curator search terms
 			// You can use this command to clear the database and restart from fresh.
 			// statement.execute("DROP ALL OBJECTS");
 

@@ -87,7 +87,8 @@ public class ControllerCuratorHome {
 	 *
 	 */
 	protected static void performSearchTerms() {
-		showNotYetAvailable("Manage Search Terms");
+		guiCuratorSearchTerms.ViewCuratorSearchTerms.displaySearchTerms(
+				ViewCuratorHome.theStage, ViewCuratorHome.theUser);
 	}
 
 
@@ -99,7 +100,8 @@ public class ControllerCuratorHome {
 	 *
 	 */
 	protected static void performEditLesson() {
-		showNotYetAvailable("Refine a Lesson");
+		guiCuratorRefineLesson.ViewCuratorRefineLesson.displayRefineLesson(
+				ViewCuratorHome.theStage, ViewCuratorHome.theUser);
 	}
 
 
